@@ -11,4 +11,4 @@ R2: <behavioral statement>
 
 ## Mandated constraints (optional)
 
-C1: <pointer to the binding SDD section, e.g. "the data model in SDD E4">
+C1: <pointer to the binding SDD entity, e.g. "the data model in SDD E1">

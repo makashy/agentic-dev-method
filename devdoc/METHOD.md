@@ -61,7 +61,7 @@ R2: A user can reset their password via email within 60 seconds.
 Optional **mandated constraints** section — a list of pointers, not content:
 
 ```
-C1: The data model in SDD §E4 is user-dictated and must be respected unless changed via the amendment protocol.
+C1: The data model in SDD E1 is user-dictated and must be respected unless changed via the amendment protocol.
 ```
 
 ### 3.2 SDD — Software Design Description
@@ -76,7 +76,7 @@ Entity table:
 | E-ID | Name | Responsibility | Serves | Depends on | Status |
 |------|------|----------------|--------|------------|--------|
 | E1 | Parser | Parses input CSV | R1 | — | fixed |
-| E2 | Auth | Email reset flow | R2 | E4 | evolving |
+| E2 | Auth | Email reset flow | R2 | E1 | evolving |
 
 - **Serves** — which requirements this entity addresses. Some entities serve none (infrastructure); that is fine.
 - **Depends on** — entities that must exist first. Drives phase ordering.
@@ -118,7 +118,7 @@ Template per phase:
 Purpose: <one sentence>
 
 Requirements met: R3, R4
-Tests: T5, T6, T7  (plus full accumulated suite from P1..P<n-1>)
+Tests: T5, T6, T7 (plus full accumulated suite from P1..P<n-1>)
 Entities implemented: E3, E4
 
 Requires: E2 (from P1) — must be complete and its tests passing before this phase starts.

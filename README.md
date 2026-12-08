@@ -26,7 +26,7 @@ The kit's `devdoc/` folder is exactly the folder a project needs. Copy it wholes
 cp -r agentic-dev-method/devdoc my-project/devdoc
 ```
 
-Then fill `devdoc/` in order — SRS → SDD → TEST_PLAN → PHASED_PLAN — and start each agent session with the bootstrap prompt in [METHOD.md §4.3](devdoc/METHOD.md).
+Then fill `devdoc/` in order — SRS → SDD → TEST_PLAN → PHASED_PLAN — and start each agent session with the bootstrap prompt in [METHOD.md §4.3](devdoc/METHOD.md#43-agent-bootstrap-prompt).
 
 ## The four documents
 
@@ -36,3 +36,7 @@ Then fill `devdoc/` in order — SRS → SDD → TEST_PLAN → PHASED_PLAN — a
 - **Phased Plan** — in what order, with what gate between phases (`P1, P2…`)
 
 Read [METHOD.md](devdoc/METHOD.md) for the rules, workflow, gate checklist, and amendment protocol.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

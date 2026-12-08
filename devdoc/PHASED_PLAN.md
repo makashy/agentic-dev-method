@@ -9,9 +9,9 @@ cross-phase dependencies, gate definition. See `METHOD.md` §3.4.
 Purpose: <one sentence>
 
 Requirements met: R1
-Tests: T1  (plus full accumulated suite from prior phases)
+Tests: T1 (plus full accumulated suite from prior phases)
 Entities implemented: E1
 
-Requires: — 
+Requires: —
 
 Gate: all listed tests pass; user reviews output and code; user accepts.
